@@ -1,0 +1,96 @@
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: Arial, sans-serif;
+  transition: 0.4s;
+}
+
+/* Light Mode */
+.light-mode {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+/* Main Card */
+.card-box {
+  width: 520px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+
+  text-align: center;
+
+  color: white;
+}
+
+/* Logo */
+.logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Developer Name */
+.developer-name {
+  color: #ffd369;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.mode-btn,
+.convert-btn,
+.copy-btn {
+
+  width: 100%;
+  margin-top: 15px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+}
+
+/* Input */
+.input-box {
+  margin-top: 20px;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+}
+
+/* Output Box */
+.output-box {
+
+  margin-top: 30px;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.15);
+}
+
+/* Result Text */
+#result {
+
+  margin-top: 10px;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  word-wrap: break-word;
+}
